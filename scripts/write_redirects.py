@@ -53,13 +53,19 @@ def main():
         location = page["location"].lstrip("/")  # e.g. programs/pmag_gui.md
         slug = page["slug"]
         new_path = "" if slug == "index" else slug.replace(".", "/")
-        url = f"{base_url}/{new_path}"
+        # The new pages are folders (programs/pmag-gui/index.html); link to the folder itself
+        url = f"{base_url}/{new_path}/" if new_path else f"{base_url}/"
         title = page.get("frontmatter", {}).get("title", new_path or "home")
 
         # e.g. programs/pmag_gui.html; the old home page intro.html goes to the new index
         target = html_dir / Path(location).with_suffix(".html")
         if target.exists():
             continue  # never overwrite a page of the new site
+        if (html_dir / Path(location).with_suffix("") / "index.html").exists():
+            # The old and new URLs are the same (api/ipmag.md is served at
+            # api/ipmag/); GitHub Pages would serve the redirect at api/ipmag
+            # in place of the page, so it would redirect to itself forever
+            continue
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(
             TEMPLATE.format(
