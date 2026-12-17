@@ -7,13 +7,9 @@ title: PmagPy
 PmagPy is a set of tools written in Python for the analysis of paleomagnetic data. It facilitates interpretation of demagnetization data, paleointensity data, and data from other types of rock magnetic experiments. The package is hosted on Github (https://github.com/PmagPy/PmagPy) and can be pip installed via PyPi (https://pypi.org/project/pmagpy/). PmagPy can be used to create a wide variety of useful plots. It is designed to work with the MagIC database (https://earthref.org/MagIC) and enables manipulation of downloaded MagIC data sets as well as preparation of new contributions for uploading to the MagIC database. Utilizing PmagPy within Jupyter notebooks enables fully documented and nicely illustrated data analysis.
 
 ::::{grid} 1 1 2 3
-:class-container: text-center
-:gutter: 3
 
 :::{grid-item-card}
-:link: installation/PmagPy_install
-:link-type: doc
-:class-header: bg-light
+:link: installation/PmagPy_install.md
 
 Installation 🪴
 ^^^
@@ -23,9 +19,7 @@ Instructions for how to install PmagPy for your use case.
 :::
 
 :::{grid-item-card}
-:link: documentation_notebooks/PmagPy_introduction
-:link-type: doc
-:class-header: bg-light
+:link: documentation_notebooks/PmagPy_introduction.ipynb
 
 Documentation notebooks ✏️
 ^^^
@@ -34,9 +28,7 @@ See capabilities of PmagPy functions within these documentation Jupyter notebook
 :::
 
 :::{grid-item-card}
-:link: example_notebooks/template_notebooks
-:link-type: doc
-:class-header: bg-light
+:link: example_notebooks/template_notebooks.md
 
 Example notebooks 📓
 ^^^
@@ -47,7 +39,6 @@ See example template notebooks that analyze datasets from the MagIC database usi
 
 :::{grid-item-card}
 :link: https://jupyterhub.earthref.org/
-:class-header: bg-light
 
 Live notebooks 🚀
 ^^^
@@ -57,7 +48,6 @@ Launch PmagPy notebooks on the Earthref JupyterHub
 
 :::{grid-item-card}
 :link: https://pmagpy.github.io/RockmagPy-notebooks
-:class-header: bg-light
 
 RockmagPy notebooks 🧲
 ^^^
@@ -67,7 +57,6 @@ Process and interpret rock magnetic experiments (hysteresis, backfield, FORC, lo
 
 :::{grid-item-card}
 :link: https://github.com/PmagPy/PmagPy-Standalone-OSX/releases/latest/
-:class-header: bg-light
 
 GUIs 🎁
 ^^^
@@ -77,7 +66,6 @@ Download and use Pmag GUI to analyze data and prepare data for MagIC.
 
 :::{grid-item-card}
 :link: https://www2.earthref.org/MagIC/
-:class-header: bg-light
 
 MagIC database ⚡
 ^^^
@@ -98,18 +86,15 @@ PmagPy is comprised of:
 
 Users of PmagPy should cite the open access article {cite:p}`Tauxe2016a`:
 
-Tauxe, L., R. Shaar, L. Jonestrask, N. L. Swanson-Hysell, R. Minnett, A. A. P. Koppers, C. G. Constable, N. Jarboe, K. Gaastra, and L. Fairchild (2016), PmagPy: Software package for paleomagnetic data analysis and a bridge to the Magnetics Information Consortium (MagIC) Database, Geochem. Geophys. Geosyst., 17, doi:[10.1002/2016GC006307](http://dx.doi.org/10.1002/2016GC006307).
+Tauxe, L., R. Shaar, L. Jonestrask, N. L. Swanson-Hysell, R. Minnett, A. A. P. Koppers, C. G. Constable, N. Jarboe, K. Gaastra, and L. Fairchild (2016), PmagPy: Software package for paleomagnetic data analysis and a bridge to the Magnetics Information Consortium (MagIC) Database, Geochem. Geophys. Geosyst., 17, doi:10.1002/2016GC006307.
 
 # Connect with us
 
 We are an open source community that welcomes discussion, feedback, and contributions of many kinds.
 
 ::::{grid} 1 1 2 2
-:class-container: text-center
-:gutter: 3
 
 :::{grid-item-card}
-:class-header: bg-light
 
 🌍 About our team
 
@@ -119,7 +104,6 @@ The code base for the PmagPy project has been built up over the years by Lisa Ta
 :::
 
 :::{grid-item-card}
-:class-header: bg-light
 
 🙌 Contribute and raise issues
 
@@ -135,15 +119,12 @@ Check out our [contributing guide](https://github.com/PmagPy/PmagPy/blob/master/
 # Analyzed with PmagPy
 
 Below are just a few of the hundreds of papers that have conducted analysis with PmagPy.
-You can find more on [{bdg-primary}`Google Scholar`](https://scholar.google.com/scholar?cites=16152229079597538403).
+You can find more on [Google Scholar](https://scholar.google.com/scholar?cites=16152229079597538403).
 
 
-::::{card-carousel} 3
+::::{grid} 1 1 3 3
 
 :::{card}
-:margin: 3
-:class-body: text-center
-:class-header: bg-light text-center
 :link: https://www.nature.com/articles/s41550-021-01469-y
 **Moon rocks**
 ^^^
@@ -153,13 +134,10 @@ You can find more on [{bdg-primary}`Google Scholar`](https://scholar.google.com/
 
 Nature Astronomy: The palaeoinclination of the ancient lunar magnetic field from an Apollo 17 basalt {cite:p}`Nichols2021a`
 +++
-Explore this paper {fas}`arrow-right`
+Explore this paper →
 :::
 
 :::{card}
-:margin: 3
-:class-body: text-center
-:class-header: bg-light text-center
 :link: https://doi.org/10.1130/B32012.1
 
 **Supercontinents**
@@ -170,13 +148,10 @@ Explore this paper {fas}`arrow-right`
 
 GSAB: Paleomagnetism of the Chuar Group...with implications for the makeup and breakup of Rodinia {cite:p}`Eyster2020a`
 +++
-Explore this paper {fas}`arrow-right`
+Explore this paper →
 :::
 
 :::{card}
-:margin: 3
-:class-body: text-center
-:class-header: bg-light text-center
 :link: https://doi.org/10.1029/2018GC007509
 
 **Ancient fields**
@@ -187,7 +162,7 @@ Explore this paper {fas}`arrow-right`
 
 G^3: Archeointensity of the Four Corners Region of the American Southwest {cite:p}`Jones2020b`
 +++
-Explore this paper {fas}`arrow-right`
+Explore this paper →
 :::
 
 ::::

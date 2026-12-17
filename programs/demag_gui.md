@@ -1,22 +1,3 @@
----
-substitutions:
-  image: |-
-    
-  image1: |-
-
-  image2: |-
-
-  image3: |-
-    
----
-
-```{eval-rst}
-.. role:: raw-latex(raw)
-   :format: latex
-```
-
-%
-
 # Demag GUI
 
 The Demag GUI (**demag_gui.py**) program enables the display and
@@ -30,17 +11,17 @@ interpretations can be exported as MagIC tables.
 ### Launching
 
 The best way to launch the Demag GUI application is through [Pmag
-GUI](#pmag_gui.py). If you have installed PmagPy using pip, (or
+GUI](pmag_gui.md). If you have installed PmagPy using pip, (or
 completed a developer install), you can run ‘pmag_gui.py’ at the command
 line to launch it. Anaconda users will instead use ‘pmag_gui_anaconda’.
 
 To use Demag GUI, you must have a MagIC format measurements file. You
 can convert other lab formats to MagIC format within [Pmag
-GUI](#pmag_gui.py). Click through step 1 in [Pmag
-GUI](#pmag_gui.py) to import all of your files and then combine them
+GUI](pmag_gui.md). Click through step 1 in [Pmag
+GUI](pmag_gui.md) to import all of your files and then combine them
 into a ‘measurements.txt’ file (and possibly specimen, sample, site, and
 location files as well). Once you have converted all of your files,
-click on the Demag GUI button in [Pmag GUI](#pmag_gui.py).
+click on the Demag GUI button in [Pmag GUI](pmag_gui.md).
 
 If you want to launch **Demag GUI** directly, (assuming **PmagPy** was
 properly installed using pip or developer install), you can simply type
@@ -145,7 +126,7 @@ Directions and Statistics’.
 
 ```{image} ../images/programs/demag_gui_FitData.jpg
 :width: 400px
-    ```
+```
 
 ### Deleting Specimen Interpretations
 

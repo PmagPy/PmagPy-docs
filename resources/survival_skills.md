@@ -18,7 +18,7 @@ world of UNIX, refer to the website at
 <http://www.tutorialspoint.com/unix/unix-quick-guide.htm>. For handy
 tricks in DOS, try this link: <http://www.c3scripts.com/tutorials/msdos>.
 For resources to get started programming in Python, 
-see the [](section_Python_intro) section. 
+see the [](#section_Python_intro) section. 
 For now, we are interested in having
 the skills to find a command line and navigate the file system in order
 to get started with **PmagPy**.
@@ -168,7 +168,7 @@ interface with git and sync with Github repositories.
 
 2. [Download git](https://git-scm.com/downloads)
 
-3. Clone the notebook repository either through Github Desktop or at the command line ([](sect-command-line)) in which case use these commands:
+3. Clone the notebook repository either through Github Desktop or at the command line ([](#sect-command-line)) in which case use these commands:
 
    ```
    git clone https://github.com/ltauxe/Python-for-Earth-Science-Students.git

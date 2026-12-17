@@ -1,0 +1,84 @@
+# Jupyter Book 2 (MyST) configuration
+# See https://jupyterbook.org and https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  title: PmagPy Documentation
+  authors:
+    - name: PmagPy Contributors
+  copyright: '2025'
+  github: PmagPy/PmagPy-docs
+  bibliography:
+    - references.bib
+  error_rules:
+    # The notebooks link to sections by their implicit heading anchors, e.g. [fisher_mean](#fisher_mean)
+    - rule: reference-target-explicit
+      severity: ignore
+  # Notebooks are rendered with their stored outputs; they are not executed during the build.
+  plugins:
+    - plugins/notebook_heading_anchors.mjs
+  toc:
+    - file: intro.md
+    - title: Installation
+      children:
+        - file: installation/PmagPy_install.md
+          children:
+            - file: installation/pip_install.md
+            - file: installation/developer_install.md
+            - file: installation/pmagpy_apps_install.md
+            - file: installation/troubleshooting.md
+            - file: programs/command_line_programs.md
+        - file: programs/pmag_gui.md
+          children:
+            - file: programs/demag_gui.md
+            - file: programs/thellier_gui.md
+        - file: resources/survival_skills.md
+        - file: resources/reproducible_random_sampling.md
+    - title: Documentation notebooks
+      children:
+        - file: documentation_notebooks/Jupyter.md
+        - file: documentation_notebooks/PmagPy_introduction.ipynb
+        - file: documentation_notebooks/PmagPy_calculations.ipynb
+        - file: documentation_notebooks/PmagPy_plots_analysis.ipynb
+        - file: documentation_notebooks/PmagPy_MagIC.ipynb
+    - title: Example notebooks
+      children:
+        - file: example_notebooks/tutorial_notebooks.md
+          children:
+            - file: example_notebooks/tutorial_notebooks/MagIC_workshop_demo.ipynb
+        - file: example_notebooks/template_notebooks.md
+          children:
+            - file: example_notebooks/template_notebooks/Inspecting_MagIC_directional_data.ipynb
+            - file: example_notebooks/template_notebooks/mean_determination.ipynb
+            - file: example_notebooks/template_notebooks/reversal_test.ipynb
+            - file: example_notebooks/template_notebooks/fold_test.ipynb
+            - file: example_notebooks/template_notebooks/conglomerate_test.ipynb
+            - file: example_notebooks/template_notebooks/PmagPy_iodp_HOLE_template.ipynb
+            - file: example_notebooks/template_notebooks/PmagPy_tsunakawa_shaw_analysis.ipynb
+            - file: example_notebooks/template_notebooks/RockmagPy_MPMS.ipynb
+            - file: example_notebooks/template_notebooks/SVEI_demo.ipynb
+        - file: example_notebooks/published_notebooks.md
+          children:
+            - file: example_notebooks/published_notebooks/Tauxe_etal_2016.ipynb
+    - title: RockmagPy
+      children:
+        - file: rockmagpy/rockmagpy_notebooks.md
+    - title: MagIC
+      children:
+        - file: MagIC/MagIC.md
+    - title: Function docstrings
+      children:
+        # The module pages are generated from the installed pmagpy by api/generate_api.py
+        - file: api/api.md
+          children:
+            - file: api/ipmag.md
+            - file: api/pmag.md
+            - file: api/pmagplotlib.md
+            - file: api/rockmag.md
+    - title: References
+      children:
+        - file: references.md
+site:
+  template: book-theme
+  options:
+    logo: images/logos/pmagpy_logo_notext.png
+    folders: true

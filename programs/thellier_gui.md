@@ -2,17 +2,17 @@
 
 [\[Essentials Chapter
 10\]](http://earthref.org/MAGIC/books/Tauxe/Essentials/WebBook3ch10.html#ch10)
-and [\[MagIC](#MagIC)\]
-[\[Thellier_GUI_full_manual.pdf\]](https://github.com/PmagPy/PmagPy-Cookbook/blob/gh-pages/thellier_GUI_full_manual.pdf)
+and [\[MagIC\]](../MagIC/MagIC.md)
+[\[Thellier_GUI_full_manual.pdf\]](thellier_GUI_full_manual.pdf)
 
 The program Thellier GUI (**thellier_gui.py**) combines functions from
-[thellier_magic.py](#thellier_magic.py) and new tools described by
+[thellier_magic](../documentation_notebooks/PmagPy_plots_analysis.ipynb#thellier_magic) and new tools described by
 [Shaar and Tauxe (2013)](http://dx.doi.org/10.1002/ggge.20062) in a
 user-friendly graphical user interface (GUI).
 
-As with [Demag GUI](#demag_gui.py), Thellier GUI can be called from
-the [command line](#command_line) or from within [Pmag
-GUI](#pmag_gui.py).
+As with [Demag GUI](demag_gui.md), Thellier GUI can be called from
+the [command line](../resources/survival_skills.md#sect-command-line) or from within [Pmag
+GUI](pmag_gui.md).
 
 To launch Thellier GUI independently, find your command line and enter:
 
@@ -26,33 +26,32 @@ If using Anaconda Python, you will instead use:
 thellier_gui_anaconda
 ```
 
-Once open, Thellier GUI loads files already prepared in a [This
-Project](#ThisProject) directory and the interpretations from
-Thellier GUI are part of the workflow of [Pmag GUI](#pmag_gui.py).
+Once open, Thellier GUI loads files already prepared in a [ThisProject](pmag_gui.md#project-directory) directory and the interpretations from
+Thellier GUI are part of the workflow of [Pmag GUI](pmag_gui.md).
 This section is a brief introduction on how to use Thellier GUI as a
 stand alone application. Much more information is available within this
 manual: [Thellier GUI full
-manual](https://github.com/PmagPy/PmagPy-Cookbook/blob/gh-pages/thellier_GUI_full_manual.pdf).
+manual](thellier_GUI_full_manual.pdf).
 
 A complete list of the definitions for paleointensity statistics used by
-Thellier GUI is available as a supplement to the article by [Paterson et
-al., 2014](#http://dx.doi.org/10.1002/2013GC005135) and available for
+Thellier GUI is available as a supplement to the article by
+{cite:t}`Paterson2014a` and available for
 download here:
 
 <http://onlinelibrary.wiley.com/store/10.1002/2013GC005135/asset/supinfo/ggge20412-sup-0001-suppinfoCORRECTED.pdf?v=1&s=e1c3ab0a86c942d1039f6d2e15496aa172dc86ec>
 
 After launching the program, a “choose project directory” dialog window
 will appear as soon as the GUI is started. Your
-[ThisProject](#Project_Directory) directory should include a file
+*ThisProject* directory should include a file
 named *magic_measurements.txt* (created for example by [Pmag
-GUI](#pmag_gui.py). If a file named *rmag_anisotropy.txt* is in the
+GUI](pmag_gui.md). If a file named *rmag_anisotropy.txt* is in the
 project directory, then the program reads in the anisotropy data.
 Reading and processing the measurements files may take several seconds,
 depending on the number of the specimens.
 
 ### Reading and compiling measurements data
 
-When your [ThisProject](#Project_Directory) project directory is
+When your *ThisProject* project directory is
 selected, the program reads all the measurement data, checks them,
 processes them and sorts them. If non-linear-TRM (NLT) data exist in
 *magic_measurement.txt* then the program tries to process the data using
@@ -84,8 +83,8 @@ left to right):
   specimens list.
 - **T min/T max:** buttons to select temperature bounds.
 - **save/delete:** save or delete current interpretation. This
-  information will be used later to generate a [redo
-  file](#mk_redo.py).
+  information will be used later to generate a redo
+  file.
 - **B_lab:** laboratory field in units of $\mu T$.
 - **B_anc:** specimen’s paleointensity in units of $\mu T$.
 - **Aniso Correction:** anisotropy correction factor.
@@ -119,4 +118,4 @@ The center of the main panel has these elements:
   mean $\pm$ standard deviation of the mean are marked as
   horizontal lines.
 
-  The bottom of the main panel include paleointensity statistics. The first line has  the threshold values (empty if N/A). The second line is the specimen's statistics. For details see Appendix A1 in \href{http://dx.doi.org/10.1002/ggge.20062}{Shaar and Tauxe (2013)}. \nocite{shaar13}
+  The bottom of the main panel include paleointensity statistics. The first line has  the threshold values (empty if N/A). The second line is the specimen's statistics. For details see Appendix A1 in [Shaar and Tauxe (2013)](https://doi.org/10.1002/ggge.20062).

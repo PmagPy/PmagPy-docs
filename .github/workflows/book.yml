@@ -1,12 +1,16 @@
 name: deploy-book
 
-# Only run this when the master branch changes
+# Run when the main branch changes, on demand from the Actions tab, and weekly
+# so the API pages pick up new pmagpy releases from PyPI
 on:
   push:
     branches:
     - main
+  workflow_dispatch:
+  schedule:
+  - cron: '0 12 * * 1'
 
-# This job installs dependencies, build the book, and pushes it to `gh-pages`
+# This job installs dependencies, builds the book, and pushes it to `gh-pages`
 jobs:
   deploy-book:
     runs-on: ubuntu-latest
@@ -19,13 +23,33 @@ jobs:
       with:
         python-version: '3.12'
 
+    # Jupyter Book 2 runs on Node.js
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+
     - name: Install dependencies
       run: |
         pip install -r requirements.txt
-    # Build the book
-    - name: Build the book
+
+    # Write the function docstring pages from the latest pmagpy release on PyPI
+    - name: Generate API pages
       run: |
-        jupyter-book build .
+        python api/generate_api.py
+
+    # Build the book; BASE_URL is the path the site is served under on GitHub Pages
+    - name: Build the book
+      env:
+        BASE_URL: /PmagPy-docs
+      run: |
+        jupyter-book build --html
+
+    # Keep links to the Jupyter Book 1 page URLs (e.g. programs/pmag_gui.html) working
+    - name: Write redirects from old page URLs
+      run: |
+        python scripts/write_redirects.py --base-url /PmagPy-docs
+
     # Push the book's HTML to github-pages
     - name: GitHub Pages action
       uses: peaceiris/actions-gh-pages@v4

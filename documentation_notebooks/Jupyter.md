@@ -8,7 +8,7 @@ The JuypterHub site can be found at jupyterhub.earthref.org.
 
 PmagPy Fundemetals
 A Juypter Notebook explaining PmagPy Online. This is a tutorial on using the EarthRef JuypterHub, PmagPy, and the MagIC database.
-A presentation of the notebook by Lisa Tauxe at the EarthCube 2020 meeting can be found at doi.org/10.1002/essoar.10504182.1.
+A presentation of the notebook by Lisa Tauxe at the EarthCube 2020 meeting can be found [on ESSOAr](https://doi.org/10.1002/essoar.10504182.1).
 
 These five Jupyter notebooks for PmagPy can also be downloaded separately and describes many of the functions and uses of the PmagPy in more detail. They can be downloaded from the PmagPy GitHub website:
 Introduction
@@ -33,7 +33,7 @@ of packages for scientific computing and plotting. The Jupyter notebook
 is one such tool. It has gained widespread use for conducting and
 presenting data analysis. Jupyter builds on the IPython project which
 began as a way to bring increased interactivity to data analysis in
-Python {raw-latex}`\citep{perez07}` and has evolved to include an
+Python {cite:p}`Perez2007a` and has evolved to include an
 interactive notebook environment that seeks to enable the full
 trajectory of scientific computing from initial analysis and
 visualization, to collaboration, and through to publication. The project
@@ -63,7 +63,7 @@ The main example notebook (Example_PmagPy_Notebook.ipynb) combines data
 from two different studies for the sake of developing a mean
 paleomagnetic pole from the upper portion of a sequence of volcanics in
 the North American Midcontinent Rift
-{raw-latex}`\citep{halls74, swansonhysell14}`. The two data files used
+{cite:p}`Halls1974a, Swanson-Hysell2014a`. The two data files used
 within the notebook can be downloaded from the MagIC database. The
 digital object identifier (doi) search option allows for the data files
 to be readily located as <https://earthref.org/MagIC/doi/10.1139/e74-113/>
@@ -79,7 +79,7 @@ loaded into dataframes and filtered using several different criteria
 **ipmag** module are used for making equal area projections and
 calculating statistics. In addition to combining the data sets to
 calculate the mean pole, the code in the notebook conducts a bootstrap
-fold test on the data using the approach of {raw-latex}`\cite{tauxe94}`
+fold test on the data using the approach of {cite:t}`Tauxe1994a`
 as well as a common mean test. The data recombinations and calculations
 done in this notebook are examples of portions of the data analysis
 workflow which are often difficult to document and reproduce. The
@@ -96,11 +96,11 @@ widgets.
 If you want to to run the example notebook interactively, you’ll need to
 follow these steps:
 
-1. [Install Python and PmagPy](#getting_python)
+1. [Install Python and PmagPy](../installation/PmagPy_install.md)
 
 2. [Download git](https://git-scm.com/downloads)
 
-3. Open your [command line](#command_line)
+3. Open your [command line](../resources/survival_skills.md#sect-command-line)
 
 4. Clone the notebook repository:
 
@@ -130,9 +130,9 @@ entire notebook, click on the ‘Cell’ button and choose ’Run All’.
 
 Now you are ready to look at some data. In the code block under the
 heading ‘Reading data from MagIC format results files’, data are read in
-from a file [downloaded](#magic_download) and unpacked from the MagIC
+from a file [downloaded](PmagPy_MagIC.ipynb#download_magic) and unpacked from the MagIC
 database. The notebook shows how to read in the data into a [pandas
-DataFrame](#pandas), and plot the directions on an equal area
+DataFrame](https://pandas.pydata.org/docs/user_guide/dsintro.html#dataframe), and plot the directions on an equal area
 projection:
 
 ```{image} ../images/documentation_notebooks/SnakeRiver.jpg

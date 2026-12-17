@@ -64,13 +64,11 @@ The second line of each MagIC table contains the column headers
 (meta-data) describing the included data. For example, a **sites** table
 might look like this:
 
-```{eval-rst}
-================= ======== =========== ============== ===== ======
-tab2em\ **sites**
-site              location lithologies geologic_types lat   lon
-AZ01              Azores   basalt      lava flow      37.80 -25.80
+```text
+tab     sites
+site    location  lithologies  geologic_types  lat    lon
+AZ01    Azores    basalt       lava flow       37.80  -25.80
 ...
-================= ======== =========== ============== ===== ======
 ```
 
 Although data can be entered directly into Excel spreadsheets by hand,
@@ -97,93 +95,34 @@ part to describe methods with lesser or greater detail. This table lists
 method codes describing various lab treatment methods to give you a
 flavor for how the codes work:
 
-```{eval-rst}
-+-------------+---------------+--------------------------------------+
-| LT-AF-D     | Lab Treatment | Alternating field: Double            |
-|             |               | demagnetization with AF along X,Y,Z  |
-|             |               | measurement followed by AF along     |
-|             |               | -X,-Y,-Z  measurement                |
-+-------------+---------------+--------------------------------------+
-| LT-AF-G     | Lab Treatment | Alternating field: Triple            |
-|             |               | demagnetization with AF along        |
-|             |               | Y,Z,X measurement followed by AF     |
-|             |               | along Y and AF along Z measurement   |
-+-------------+---------------+--------------------------------------+
-| LT-AF-I     | Lab Treatment | Alternating field: In laboratory     |
-|             |               | field                                |
-+-------------+---------------+--------------------------------------+
-| LT-AF-Z     | Lab Treatment | Alternating field: In zero field     |
-+-------------+---------------+--------------------------------------+
-| LT-CHEM     | Lab Treatment | Cleaning of porous rocks by chemical |
-|             |               | leaching with HCl                    |
-+-------------+---------------+--------------------------------------+
-| LT-FC       | Lab Treatment | Specimen cooled with laboratory      |
-|             |               | field on                             |
-+-------------+---------------+--------------------------------------+
-| LT-HT-I     | Lab Treatment | High temperature treatment: In       |
-|             |               | laboratory field                     |
-+-------------+---------------+--------------------------------------+
-| LT-HT-Z     | Lab Treatment | High temperature treatment: In zero  |
-|             |               | field                                |
-+-------------+---------------+--------------------------------------+
-| LT-IRM      | Lab Treatment | IRM imparted to specimen prior to    |
-|             |               | measurement                          |
-+-------------+---------------+--------------------------------------+
-| LT-LT-I     | Lab Treatment | Low temperature treatment: In        |
-|             |               | laboratory field                     |
-+-------------+---------------+--------------------------------------+
-| LT-LT-Z     | Lab Treatment | Low temperature treatment: In zero   |
-|             |               | field                                |
-+-------------+---------------+--------------------------------------+
-| LT-M-I      | Lab Treatment | Using microwave radiation: In        |
-|             |               | laboratory field                     |
-+-------------+---------------+--------------------------------------+
-| LT-M-Z      | Lab Treatment | Using microwave radiation: In zero   |
-|             |               | field                                |
-+-------------+---------------+--------------------------------------+
-| LT-NO       | Lab Treatment | No treatments applied before         |
-|             |               | measurement                          |
-+-------------+---------------+--------------------------------------+
-| LT-NRM-APAR | Lab Treatment | Specimen heating and cooling:        |
-|             |               | Laboratory field anti-parallel to the|
-|             |               | NRM vector                           |
-+-------------+---------------+--------------------------------------+
-| LT-NRM-PAR  | Lab Treatment | Specimen heating and cooling:        |
-|             |               | Laboratory field parallel to the     |
-|             |               | the NRM vector                       |
-+-------------+---------------+--------------------------------------+
-| LT-NRM-PERP | Lab Treatment | Specimen heating and cooling:        |
-|             |               | Laboratory field perpendicular to    |
-|             |               | the NRM vector                       |
-+-------------+---------------+--------------------------------------+
-| LT-PTRM-I   | Lab Treatment | pTRM tail check: After zero field    |
-|             |               | step, perform an in field cooling    |
-+-------------+---------------+--------------------------------------+
-| LT-PTRM-MD  | Lab Treatment | pTRM tail check: After in laboratory |
-|             |               | field step, perform a zero field     |
-|             |               | cooling at same temperature          |
-+-------------+---------------+--------------------------------------+
-| LT-PTRM-Z   | Lab Treatment | pTRM tail check: After in laboratory |
-|             |               | field step, perform a zero field     |
-|             |               | cooling at a lower temperature       |
-+-------------+---------------+--------------------------------------+
-| LT-T-I      | Lab Treatment | Specimen cooling: In laboratory      |
-|             |               | field                                |
-+-------------+---------------+--------------------------------------+
-| LT-T-Z      | Lab Treatment | Specimen cooling: In zero field      |
-+-------------+---------------+--------------------------------------+
-| LT-VD       | Lab Treatment | Viscous demagnetization by applying  |
-|             |               | MU-metal screening                   |
-+-------------+---------------+--------------------------------------+
-| LP-X        | Lab Treatment | Susceptibility                       |
-+-------------+---------------+--------------------------------------+
-| LT-ZF-C     | Lab Treatment | Zero field cooled, low temperature   |
-|             |               | IRM imparted                         |
-+-------------+---------------+--------------------------------------+
-| LT-ZF-CI    | Lab Treatment | Zero field cooled, induced M         |
-|             |               | measured on warming                  |
-+-------------+---------------+--------------------------------------+
-```
+| Code | Category | Description |
+| --- | --- | --- |
+| LT-AF-D | Lab Treatment | Alternating field: Double demagnetization with AF along X,Y,Z measurement followed by AF along -X,-Y,-Z measurement |
+| LT-AF-G | Lab Treatment | Alternating field: Triple demagnetization with AF along Y,Z,X measurement followed by AF along Y and AF along Z measurement |
+| LT-AF-I | Lab Treatment | Alternating field: In laboratory field |
+| LT-AF-Z | Lab Treatment | Alternating field: In zero field |
+| LT-CHEM | Lab Treatment | Cleaning of porous rocks by chemical leaching with HCl |
+| LT-FC | Lab Treatment | Specimen cooled with laboratory field on |
+| LT-HT-I | Lab Treatment | High temperature treatment: In laboratory field |
+| LT-HT-Z | Lab Treatment | High temperature treatment: In zero field |
+| LT-IRM | Lab Treatment | IRM imparted to specimen prior to measurement |
+| LT-LT-I | Lab Treatment | Low temperature treatment: In laboratory field |
+| LT-LT-Z | Lab Treatment | Low temperature treatment: In zero field |
+| LT-M-I | Lab Treatment | Using microwave radiation: In laboratory field |
+| LT-M-Z | Lab Treatment | Using microwave radiation: In zero field |
+| LT-NO | Lab Treatment | No treatments applied before measurement |
+| LT-NRM-APAR | Lab Treatment | Specimen heating and cooling: Laboratory field anti-parallel to the NRM vector |
+| LT-NRM-PAR | Lab Treatment | Specimen heating and cooling: Laboratory field parallel to the the NRM vector |
+| LT-NRM-PERP | Lab Treatment | Specimen heating and cooling: Laboratory field perpendicular to the NRM vector |
+| LT-PTRM-I | Lab Treatment | pTRM tail check: After zero field step, perform an in field cooling |
+| LT-PTRM-MD | Lab Treatment | pTRM tail check: After in laboratory field step, perform a zero field cooling at same temperature |
+| LT-PTRM-Z | Lab Treatment | pTRM tail check: After in laboratory field step, perform a zero field cooling at a lower temperature |
+| LT-T-I | Lab Treatment | Specimen cooling: In laboratory field |
+| LT-T-Z | Lab Treatment | Specimen cooling: In zero field |
+| LT-VD | Lab Treatment | Viscous demagnetization by applying MU-metal screening |
+| LP-X | Lab Treatment | Susceptibility |
+| LT-ZF-C | Lab Treatment | Zero field cooled, low temperature IRM imparted |
+| LT-ZF-CI | Lab Treatment | Zero field cooled, induced M measured on warming |
 
 ## Uploading to MagIC
 

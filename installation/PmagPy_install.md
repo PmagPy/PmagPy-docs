@@ -2,7 +2,7 @@
 
 You have several options for using PmagPy, depending on what you want to do with it.
 
-- If you only want the graphical user interfaces (GUIs) — [Pmag GUI](../programs/pmag_gui.md), [Demag GUI](../programs/demag_gui.md), and [Thellier GUI](../programs/thellier_gui.md) — without the rest of PmagPy's functionality, you can download a standalone application that doesn't require Python (see [](section_Standalone_GUI)).
+- If you only want the graphical user interfaces (GUIs) — [Pmag GUI](../programs/pmag_gui.md), [Demag GUI](../programs/demag_gui.md), and [Thellier GUI](../programs/thellier_gui.md) — without the rest of PmagPy's functionality, you can download a standalone application that doesn't require Python (see [](#section_Standalone_GUI)).
 
 - If you want the full PmagPy library, the [command-line programs](../programs/command_line_programs.md), and the ability to use PmagPy in Jupyter notebooks, do a [pip install](pip_install.md).
 
